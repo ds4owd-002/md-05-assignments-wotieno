@@ -42,9 +42,9 @@ as_date("2024-03-15")
 
 1.  Use `as_date()` to convert each of the following strings into a date and run them in a single code chunk:
 
-- `"2020-01-31"`
-- `"2023-07-04"`
-- `"1999-12-31"`
+-   `"2020-01-31"`
+-   `"2023-07-04"`
+-   `"1999-12-31"`
 
 ```{r}
 as_date("2020-01-31")
@@ -78,9 +78,9 @@ today() - as_date("2000-01-01")
 
 Use `mutate()` together with `year()`, `month()`, and `day()` to add three new columns to `economics`:
 
-- `year` containing the year of `date`
-- `month` containing the month of `date`
-- `day` containing the day of the month of `date`
+-   `year` containing the year of `date`
+-   `month` containing the month of `date`
+-   `day` containing the day of the month of `date`
 
 Save the result in a new object called `economics_dates`.
 
@@ -234,4 +234,4 @@ economics_recent
 
 ## Task 11: Commit & Push & Issue
 
-- Refer back to the instructions on the course website to complete the assignment.
+-   Refer back to the instructions on the course website to complete the assignment.

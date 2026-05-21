@@ -72,10 +72,10 @@ The column names `n_countries`, `life_exp_mean` and `gdp_mean` are fine for code
 
 Use the `col.names` argument of `kable()` to display the columns as:
 
-- `"Continent"`
-- `"Number of countries"`
-- `"Mean life expectancy (years)"`
-- `"Mean GDP per capita (USD)"`
+-   `"Continent"`
+-   `"Number of countries"`
+-   `"Mean life expectancy (years)"`
+-   `"Mean GDP per capita (USD)"`
 
 Keep `digits = 1` so values are still rounded to one decimal place.
 
@@ -137,8 +137,8 @@ gapminder_2007_summary |>
 
 Use `gt()` together with `tab_header()` to add:
 
-- a title: `"Life expectancy and GDP per capita"`
-- a subtitle: `"By continent, 2007"`
+-   a title: `"Life expectancy and GDP per capita"`
+-   a subtitle: `"By continent, 2007"`
 
 ```{r}
 gapminder_2007_summary |>
@@ -153,10 +153,10 @@ gapminder_2007_summary |>
 
 Use `cols_label()` to give the columns reader-friendly names in your `gt()` table:
 
-- `continent` → `"Continent"`
-- `n_countries` → `"Number of countries"`
-- `life_exp_mean` → `"Mean life expectancy (years)"`
-- `gdp_mean` → `"Mean GDP per capita (USD)"`
+-   `continent` → `"Continent"`
+-   `n_countries` → `"Number of countries"`
+-   `life_exp_mean` → `"Mean life expectancy (years)"`
+-   `gdp_mean` → `"Mean GDP per capita (USD)"`
 
 Keep the title and subtitle from the previous task.
 
@@ -208,4 +208,4 @@ gapminder_2007_summary |>
 
 ## Task 12: Commit & Push & Issue
 
-- Refer back to the instructions on the course website to complete the assignment.
+-   Refer back to the instructions on the course website to complete the assignment.
